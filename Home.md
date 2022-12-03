@@ -1,4 +1,4 @@
 Welcome to the Home_Assistant_NeoSmartBlinds wiki!
 
 
-Discord Link:  https://discord.gg/XR9VaCSKPK
+Discord Link:  https://discord.gg/wNqEyBwNSG
